@@ -1,8 +1,8 @@
 import { create } from 'zustand'
-import { User } from '@supabase/supabase-js'
-import { Transaction } from '../services/transactions'
-import { BudgetCategory } from '../services/budgets'
-import { SavingsGoal } from '../services/savings'
+import type { User } from '@supabase/supabase-js'
+import type { Transaction } from '../services/transactions'
+import type { BudgetCategory } from '../services/budgets'
+import type { SavingsGoal } from '../services/savings'
 
 interface AppState {
   user: User | null

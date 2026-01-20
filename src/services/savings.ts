@@ -69,7 +69,7 @@ export const getSavingsGoals = async (userId: string) => {
 
     if (error) throw error
 
-    return data.map(goal => ({
+    return data.map((goal: any) => ({
       ...goal,
       deadline: new Date(goal.deadline),
       created_at: new Date(goal.created_at),

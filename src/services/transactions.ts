@@ -93,7 +93,7 @@ export const getTransactions = async (userId: string, filters?: {
 
     if (error) throw error
 
-    return data.map(transaction => ({
+    return data.map((transaction: any) => ({
       ...transaction,
       date: new Date(transaction.date),
       created_at: new Date(transaction.created_at),

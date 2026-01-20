@@ -1,4 +1,4 @@
-import { User } from '@supabase/supabase-js'
+import type { User } from '@supabase/supabase-js'
 import { supabase } from '../config/supabase'
 
 export const signUp = async (email: string, password: string, name: string) => {
