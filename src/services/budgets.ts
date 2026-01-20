@@ -64,7 +64,7 @@ export const getBudgetCategories = async (userId: string) => {
 
     if (error) throw error
 
-    return data.map(category => ({
+    return data.map((category: any) => ({
       ...category,
       created_at: new Date(category.created_at),
       updated_at: new Date(category.updated_at),

@@ -39,7 +39,7 @@ const mockTransactions: Transaction[] = [
 
 export default function Transactions() {
   const [transactions] = useState<Transaction[]>(mockTransactions)
-  const [showAddModal, setShowAddModal] = useState(false)
+  const [, setShowAddModal] = useState(false)
 
   return (
     <div className="space-y-6">
